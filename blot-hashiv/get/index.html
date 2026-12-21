@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="hy"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Blot Armenia: Score · բազար բլոտի հաշիվը</title>
+<meta name="description" content="Խաղում եք իսկական քարտերով, իսկ հաշիվը պահում է հեռախոսը։ Հայերեն, ներբեռնումն անվճար է։">
+<meta name="theme-color" content="#ffb062">
+<meta property="og:title" content="Blot Armenia: Score · բազար բլոտի հաշիվը"><meta property="og:image" content="https://gevorgsc.github.io/brainlab-privacy/blot-hashiv/get/img/icon.png">
+<link rel="icon" href="img/icon.png"><link rel="preload" href="arm.ttf" as="font" type="font/ttf" crossorigin>
+<style>
+@font-face{font-family:Arm;src:url(arm.ttf);font-weight:800;font-display:swap;unicode-range:U+0530-058F}
+*{box-sizing:border-box;margin:0}
+body{color:#24163f;background:#fffaf1 linear-gradient(#ffb062,#ffc98f 520px,#fffaf1 1000px) no-repeat;font:800 17px/1.5 Arm,system-ui,sans-serif;text-align:center;-webkit-font-smoothing:antialiased}
+main{max-width:480px;margin:auto;padding:0 22px calc(120px + env(safe-area-inset-bottom))}
+.icon{width:104px;height:104px;border-radius:24px;box-shadow:0 12px 30px #5a2a0055;margin-top:34px}
+h1{font:800 34px/1.15 Arm,system-ui;margin-top:16px;letter-spacing:-.01em}
+.lead{font-size:21px;line-height:1.35;margin-top:10px}
+.sub{color:#5b3512;margin-top:6px;font-size:16px}
+.btn{display:block;background:#24163f;color:#fffaf1;font:800 20px/1.25 Arm,system-ui;text-decoration:none;padding:19px 16px;border-radius:20px;box-shadow:0 14px 30px #5a2a0044}
+.btn:active{transform:translateY(2px)}
+.btn:focus-visible{outline:3px solid #b04a0e;outline-offset:3px}
+.top{margin-top:24px}
+.note{color:#5b3512;font-size:14px;margin-top:14px}
+.shot{margin:34px auto 0;width:min(78%,290px);padding:7px;background:#24163f;border-radius:36px;box-shadow:0 20px 44px #5a2a0044}
+.shot img,.two img{width:100%;height:auto;display:block;border-radius:29px}
+h2{font:800 22px/1.3 Arm,system-ui;margin:40px 0 14px}
+ul{list-style:none;padding:0;text-align:left}
+li{padding:14px 0;border-top:1px solid #24163f22;line-height:1.4}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:26px}
+.two div{padding:5px;background:#24163f;border-radius:26px}.two img{border-radius:21px}
+footer{margin-top:34px;font-size:14px;color:#5b4a3a}footer a{color:#8a3a08}
+.bar{position:fixed;inset:auto 0 0;padding:14px 22px calc(18px + env(safe-area-inset-bottom));background:linear-gradient(#fffaf100,#fffaf1 38%);transform:translateY(110%);transition:transform .25s}
+.bar.on{transform:none}.bar .btn{max-width:436px;margin:auto}
+@media(prefers-reduced-motion:reduce){.bar{transition:none}}
+</style></head><body><main>
+<img class="icon" src="img/icon.png" alt="" width="104" height="104">
+<h1>Blot Armenia: Score</h1>
+<p class="lead">Պահում է բազար բլոտի հաշիվը</p>
+<p class="sub">Խաղում եք իսկական քարտերով, հաշվում է հեռախոսը</p>
+<a class="btn top" id="get" href="https://apps.apple.com/app/id6848791341">Ներբեռնել App Store-ից</a>
+<p class="note">iPhone-ի համար · Ներբեռնումն անվճար է</p>
+<div class="shot"><img src="img/s0.jpg" alt="Բլոտի հաշիվը հավելվածի էկրանին"></div>
+<h2>Ինչպես է աշխատում</h2>
+<ul>
+<li>Նշիր՝ ով ասաց և քանիսը, հետո գրիր արդյունքը</li>
+<li>Հաշվում է քուանշը, սուրը, կապուտը, թերզը և բլոտը</li>
+<li>Հաշիվը երևում է նաև կողպված էկրանին</li>
+<li>Սխալվեցի՞ր. սեղմիր տողի վրա և ուղղիր</li>
+</ul>
+<div class="two"><div><img src="img/s1.jpg" alt="Արդյունքի գրանցումը" loading="lazy"></div><div><img src="img/s3.jpg" alt="Խաղի ավարտը՝ ով հաղթեց" loading="lazy"></div></div>
+<footer>Naren Studio · <a href="../">Գաղտնիություն և աջակցություն</a></footer>
+</main>
+<div class="bar" id="bar" inert><a class="btn" href="https://apps.apple.com/app/id6848791341">Ներբեռնել App Store-ից</a></div>
+<script>
+new IntersectionObserver(function(e){var off=!e[0].isIntersecting;bar.classList.toggle('on',off);bar.inert=!off}).observe(document.getElementById('get'));
+</script>
+</body></html>
